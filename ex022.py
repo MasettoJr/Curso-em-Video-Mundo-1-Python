@@ -1,0 +1,7 @@
+n = input('Digite seu nome completo: ')
+split = n.split()
+j = ''.join(split)
+print('Nome com todas as letras maiúsculas: {}'.format(n.upper()))
+print('Nome com todas as letras minúsculas: {}'.format(n.lower()))
+print('Primeiro nome: {}'.format(split[0]))
+print(len(split[0]))
